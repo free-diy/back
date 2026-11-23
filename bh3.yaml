@@ -1,5 +1,2 @@
 payload:
-  - DOMAIN-SUFFIX,5721004.xyz
-  - DOMAIN-SUFFIX,video-cdn.net
-  - DOMAIN-SUFFIX,live-video.net
-  - DOMAIN-SUFFIX,pandalive.co.kr
+  - DOMAIN-SUFFIX,services.googleapis.cn
